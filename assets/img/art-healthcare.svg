@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#eef2fb"/><stop offset="1" stop-color="#e3e8f3"/>
+  </linearGradient>
+  <linearGradient id="gdark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1426"/><stop offset="0.55" stop-color="#0d1a33"/><stop offset="1" stop-color="#0a1220"/>
+  </linearGradient>
+  <linearGradient id="garea" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3b82f6" stop-opacity="0.32"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="gbar" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#93b4f7"/><stop offset="1" stop-color="#2563eb"/>
+  </linearGradient>
+  <linearGradient id="gbar2" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1e40af"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2563eb" stop-opacity="0.55"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+    <path d="M80 0H0V80" fill="none" stroke="#0b1220" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+  <pattern id="griddark" width="80" height="80" patternUnits="userSpaceOnUse">
+    <path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+  
+</defs><rect width="1600" height="900" fill="url(#g1)"/><rect width="1600" height="900" fill="url(#grid)"/><circle cx="250" cy="700" r="420" fill="#3b82f6" fill-opacity="0.06"/><path d="M170,537 L285,477 L399,509 L514,440 L628,463 L743,403 L857,426 L972,367 L1086,408 L1201,445 L1315,390 L1430,348 L1430,730 L170,730 Z" fill="url(#garea)"/><path d="M170,537 L285,477 L399,509 L514,440 L628,463 L743,403 L857,426 L972,367 L1086,408 L1201,445 L1315,390 L1430,348" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="170" cy="537" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><circle cx="399" cy="509" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><circle cx="628" cy="463" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><circle cx="857" cy="426" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><circle cx="1086" cy="408" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><circle cx="1315" cy="390" r="7" fill="#fff" stroke="#2563eb" stroke-width="3.5"/><path d="M170,730 H1430" stroke="#0b1220" stroke-opacity="0.18" stroke-width="2.5"/><rect x="1280" y="200" width="150" height="26" rx="13" fill="#2563eb" opacity="0.9"/><rect x="1320" y="246" width="110" height="26" rx="13" fill="#93b4f7" opacity="0.9"/><rect x="1350" y="292" width="80" height="26" rx="13" fill="#c9d8f7" opacity="0.9"/></svg>

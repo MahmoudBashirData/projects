@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="gdark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1426"/><stop offset="0.55" stop-color="#0d1a33"/><stop offset="1" stop-color="#0a1220"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2563eb" stop-opacity="0.42"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#7ea6ff" stop-opacity="0.16"/><stop offset="1" stop-color="#7ea6ff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="griddark" width="80" height="80" patternUnits="userSpaceOnUse">
+    <path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#gdark)"/>
+<rect width="1600" height="900" fill="url(#griddark)"/>
+<circle cx="1290" cy="330" r="470" fill="url(#glow)"/>
+<ellipse cx="900" cy="480" rx="700" ry="260" fill="url(#glow2)"/>
+<path d="M60,860 L1540,860" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2"/>
+<path d="M60,700 L1540,190" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2" stroke-dasharray="5 12"/>
+<path d="M90,690 L250,668 L390,632 L520,626 L650,578 L780,528 L910,462 L1040,352 L1170,250 L1300,186 L1510,150" fill="none" stroke="#8fb4ff" stroke-opacity="0.25" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" filter="none"/>
+<path d="M90,690 L250,668 L390,632 L520,626 L650,578 L780,528 L910,462 L1040,352 L1170,250 L1300,186 L1510,150" fill="none" stroke="#a8c4ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="626" r="8" fill="#0b1426" stroke="#8fb4ff" stroke-width="3.5"/><circle cx="910" cy="462" r="8" fill="#0b1426" stroke="#8fb4ff" stroke-width="3.5"/><circle cx="1300" cy="186" r="8" fill="#0b1426" stroke="#8fb4ff" stroke-width="3.5"/>
+</svg>
