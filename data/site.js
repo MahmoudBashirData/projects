@@ -189,6 +189,8 @@ window.SITE = {
       image: "assets/img/art-heartai.svg",
       metric: { value: "95.31%", label: "accuracy" },
       metric2: { value: "0.9847", label: "AUC" },
+      metricAr: { label: "الدقة" },
+      metric2Ar: { label: "المساحة تحت المنحنى" },
       year: "2026",
       featured: true,
       links: {
