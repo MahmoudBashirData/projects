@@ -57,8 +57,8 @@ Rules that matter:
 - The **first** project renders as the wide featured row.
 - `category` creates the filter chips automatically.
 - `status: "in-progress"` renders the dimmed "in progress" style.
-- `links.githubHidden: true` hides one button while keeping its URL. Currently set on HeartAI
-  because that repo is private; delete the line when the repo is public.
+- `links.githubHidden: true` hides one button while keeping its URL. Nothing uses it right now;
+  set it on a project whose repo is still private.
 - `active: false` keeps the entry in the file but does not render it. Use it to park a project
   without deleting it; flip it back to `true` (or delete the line) to show it again. The project
   counter only counts what is visible.
