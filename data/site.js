@@ -192,9 +192,8 @@ window.SITE = {
       year: "2026",
       featured: true,
       links: {
-        // The repo is private right now, so the button is hidden but the URL is kept.
-        // Delete the githubHidden line (or set it to false) the moment the repo is public.
-        githubHidden: true,
+        // Repo is public now, so the Code button shows.
+        githubHidden: false,
         github: "https://github.com/MahmoudBashirData/heart-disease-prediction",
         demo: "",
         report: "",
