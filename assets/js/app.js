@@ -119,8 +119,14 @@
 
     var pf = document.getElementById("nav-portfolio");
     if (pf) {
-      if (OWNER.portfolio) { pf.href = OWNER.portfolio; pf.hidden = false; }
-      else pf.hidden = true;
+      if (OWNER.portfolio) {
+        pf.href = OWNER.portfolio;
+        pf.hidden = false;
+      } else {
+        // No portfolio URL yet: hide it and drop the href so it is never a dead link.
+        pf.removeAttribute("href");
+        pf.hidden = true;
+      }
     }
   }
 
@@ -135,8 +141,19 @@
 
     var label = document.querySelector('[data-i18n="statProjects"]');
     if (label) {
-      if (lang === "ar") label.textContent = total === 1 ? "مشروع" : "مشاريع";
-      else label.textContent = total === 1 ? "Project" : "Projects";
+      if (lang === "ar") {
+        // Arabic has a dual form: two projects is "مشروعان", with no digit.
+        if (total === 2) {
+          label.textContent = "مشروعان";
+          node.hidden = true;
+        } else {
+          label.textContent = total === 1 ? "مشروع" : "مشاريع";
+          node.hidden = false;
+        }
+      } else {
+        label.textContent = total === 1 ? "Project" : "Projects";
+        node.hidden = false;
+      }
     }
 
     var noMotion =
@@ -237,6 +254,8 @@
       card.appendChild(meta);
       list.appendChild(card);
     });
+
+    observeReveals(list);
   }
 
   /* --------------------------------------------------------------- filters */
@@ -328,11 +347,13 @@
 
     if (p.metric && p.metric.value) {
       var mrow = el("div", "row-metrics");
-      [p.metric, p.metric2].forEach(function (m) {
+      [p.metric, p.metric2].forEach(function (m, i) {
         if (!m || !m.value) return;
+        var arM = i === 0 ? p.metricAr : p.metric2Ar;
+        var label = (lang === "ar" && arM && arM.label) ? arM.label : (m.label || "");
         var box = el("div", "metric");
         box.appendChild(el("b", null, m.value));
-        box.appendChild(el("span", null, m.label || ""));
+        box.appendChild(el("span", null, label));
         mrow.appendChild(box);
       });
       main.appendChild(mrow);
